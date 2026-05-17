@@ -22,6 +22,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "MAX30102.h"
+#include "stm32u5xx_it.h"
 #include <stdio.h>
 #include <string.h>
 /* USER CODE END Includes */
@@ -33,7 +34,7 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-
+demo
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
